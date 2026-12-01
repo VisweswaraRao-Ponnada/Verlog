@@ -1,0 +1,70 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/viswe/OneDrive/Desktop/feature/Verilog/job/mux_using_comprator
+vmux32
+Z1 !s110 1789754063
+!i10b 1
+!s100 nEf36G4LiA@_h8j0oSHZM2
+ILcnH=4X<SiXPL^<e0b@hm2
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1789753913
+8mux32.v
+Fmux32.v
+L0 1
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1789754063.000000
+!s107 mux32.v|
+!s90 -reportprogress|300|mux32.v|
+!i113 1
+Z5 tCvgOpt 0
+vmux4_1
+!s110 1789750720
+!i10b 1
+!s100 [13_UX2z0US^YMCWnH8JD0
+I?LDD^k>oHVcQDTeMeDS@G2
+R2
+R0
+w1789750711
+8comparator.v
+Fcomparator.v
+L0 1
+R3
+r1
+!s85 0
+31
+!s108 1789750720.000000
+!s107 comparator.v|
+!s90 -reportprogress|300|comparator.v|
+!i113 1
+R5
+vtb
+R1
+!i10b 1
+!s100 SJ^YOmTllEe]9K4HYQPSa0
+I5Zla:VV:A7Fz4nUe@a2OM3
+R2
+R0
+w1789754057
+8muxtb.v
+Fmuxtb.v
+L0 2
+R3
+r1
+!s85 0
+31
+R4
+!s107 muxtb.v|
+!s90 -reportprogress|300|muxtb.v|
+!i113 1
+R5
