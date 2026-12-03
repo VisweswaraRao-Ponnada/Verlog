@@ -1,0 +1,111 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/viswe/OneDrive/Desktop/feature/Verilog/job/day-13
+vfs_using_hs
+Z1 !s110 1786587244
+!i10b 1
+!s100 Io8jILg:d7T5:[SMLjS0C1
+I?e29L4TX<eL2F9AJmLd=;3
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z3 w1786558069
+Z4 8fs_usnig_hs.v
+Z5 Ffs_usnig_hs.v
+L0 9
+Z6 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z7 !s108 1786587244.000000
+Z8 !s107 fs_usnig_hs.v|
+Z9 !s90 -reportprogress|300|fs_usnig_hs.v|
+!i113 1
+Z10 tCvgOpt 0
+vha
+Z11 !s110 1786587108
+!i10b 1
+!s100 >bG5GabPh2Ll<4YJUzgb11
+IBVC_4IW;hoihjNXaL100D3
+R2
+R0
+Z12 w1786540331
+Z13 8fa_twoha.v
+Z14 Ffa_twoha.v
+L0 1
+R6
+r1
+!s85 0
+31
+Z15 !s108 1786587107.000000
+Z16 !s107 fa_twoha.v|
+Z17 !s90 -reportprogress|300|fa_twoha.v|
+!i113 1
+R10
+vhs
+R1
+!i10b 1
+!s100 cTV_h1kIanANom7F^WU0U0
+IlTgAZC>GEh]hG]g5f4Do10
+R2
+R0
+R3
+R4
+R5
+L0 1
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vtb
+R1
+!i10b 1
+!s100 o>Jem`4eRJU`11;E9XR0>0
+Ikl1TGOQfd=F2??BHlSX?c0
+R2
+R0
+w1786558085
+8tb.v
+Ftb.v
+L0 1
+R6
+r1
+!s85 0
+31
+R7
+!s107 tb.v|
+!s90 -reportprogress|300|tb.v|
+!i113 1
+R10
+vtwo_ha_oneFA
+R11
+!i10b 1
+!s100 `92][H=mm=ZfD2^h0?Zl82
+I0nfZJKJN>ZY_^RXMD=M;D3
+R2
+R0
+R12
+R13
+R14
+L0 9
+R6
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 1
+R10
+ntwo_ha_one@f@a
