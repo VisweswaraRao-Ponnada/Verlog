@@ -1,0 +1,90 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/viswe/OneDrive/Desktop/feature/Verilog/job/day-14
+vf4_bit_ripple_add
+Z1 !s110 1786674381
+!i10b 1
+!s100 Cnh3C55cZ`GJIIoDd=@3:2
+Iimkc@bfhSJ5QGR5jU^^ZM3
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z3 w1786630549
+Z4 8four_ripple.v
+Z5 Ffour_ripple.v
+L0 9
+Z6 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z7 !s108 1786674381.000000
+Z8 !s107 four_ripple.v|
+Z9 !s90 -reportprogress|300|four_ripple.v|
+!i113 1
+Z10 tCvgOpt 0
+vfa
+R1
+!i10b 1
+!s100 0oznbczhZ?7hkmaAKF]Bd1
+Icd5jz?UanX9VkQ>aUV7dD0
+R2
+R0
+R3
+R4
+R5
+L0 1
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vha
+!s110 1786629104
+!i10b 1
+!s100 K:>ic2imCzD7WWiGa2h<G1
+I7U0W^mU;lJ]hbB3XLL9;j2
+R2
+R0
+w1786629017
+R4
+R5
+L0 1
+R6
+r1
+!s85 0
+31
+!s108 1786629104.000000
+R8
+R9
+!i113 1
+R10
+vtb
+R1
+!i10b 1
+!s100 >@WT7RXG6VAZmYKKMJP:Z3
+IgF;0>6F[aA`mAF7;jOdPh3
+R2
+R0
+w1786674375
+8ripple4_tb.v
+Fripple4_tb.v
+L0 1
+R6
+r1
+!s85 0
+31
+R7
+!s107 ripple4_tb.v|
+!s90 -reportprogress|300|ripple4_tb.v|
+!i113 1
+R10
