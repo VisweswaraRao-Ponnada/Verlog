@@ -1,0 +1,152 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/viswe/OneDrive/Desktop/feature/Verilog/job/16
+vf4_bit_ripple_add
+Z1 !s110 1787681319
+!i10b 1
+!s100 heOGPNTEO^lDX]_:;`1NL3
+IH]]?0;B3SM1Bf_hOb5[KU2
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z3 w1787234633
+Z4 8four_ripple.v
+Z5 Ffour_ripple.v
+L0 9
+Z6 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z7 !s108 1787681318.000000
+Z8 !s107 four_ripple.v|
+Z9 !s90 -reportprogress|300|four_ripple.v|
+!i113 1
+Z10 tCvgOpt 0
+vfa
+R1
+!i10b 1
+!s100 0oznbczhZ?7hkmaAKF]Bd1
+Icd5jz?UanX9VkQ>aUV7dD0
+R2
+R0
+R3
+R4
+R5
+L0 1
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vfour_BCD
+Z11 !s110 1787681318
+!i10b 1
+!s100 kOchJkF=6b>fe>DH=];S]0
+I<?9V0[eYm`ZUBdRmkIYQW2
+R2
+R0
+w1787249950
+Z12 8four_bcd.v
+Z13 Ffour_bcd.v
+L0 1
+R6
+r1
+!s85 0
+31
+R7
+Z14 !s107 four_bcd.v|
+Z15 !s90 -reportprogress|300|four_bcd.v|
+!i113 1
+R10
+nfour_@b@c@d
+vfour_RCA
+!s110 1787247493
+!i10b 1
+!s100 ><3G2:W5h]5?7in3C0zaH1
+I^K9Mk[fl>e:@E:;:ThVRb1
+R2
+R0
+w1787247422
+R12
+R13
+L0 1
+R6
+r1
+!s85 0
+31
+!s108 1787247493.000000
+R14
+R15
+!i113 1
+R10
+nfour_@r@c@a
+vn_bit_ripple_adder
+Z16 !s110 1787300548
+!i10b 1
+!s100 M0@8bh5KjQZ98JN`nQ=dA0
+I[8QSn;OoYF1]oYmR>BZNb2
+R2
+R0
+w1787300465
+8n_bit_ripple.v
+Fn_bit_ripple.v
+L0 1
+R6
+r1
+!s85 0
+31
+Z17 !s108 1787300548.000000
+!s107 n_bit_ripple.v|
+!s90 -reportprogress|300|n_bit_ripple.v|
+!i113 1
+R10
+vtb
+R11
+!i10b 1
+!s100 PalMQ_j]9PlD@z4T_TYV71
+IB]z1AU^]kMibPZ[C3Z1jZ3
+R2
+R0
+w1787249960
+8bcd_tb.v
+Fbcd_tb.v
+L0 1
+R6
+r1
+!s85 0
+31
+R7
+!s107 bcd_tb.v|
+!s90 -reportprogress|300|bcd_tb.v|
+!i113 1
+R10
+vtb1
+R16
+!i10b 1
+!s100 0m3?8QmMfQ5aS9DR?o6iJ2
+IP1`PbLYzneKbGTT2P18^01
+R2
+R0
+w1787300521
+8n_bit_ripple_tb.v
+Fn_bit_ripple_tb.v
+L0 1
+R6
+r1
+!s85 0
+31
+R17
+!s107 n_bit_ripple_tb.v|
+!s90 -reportprogress|300|n_bit_ripple_tb.v|
+!i113 1
+R10
