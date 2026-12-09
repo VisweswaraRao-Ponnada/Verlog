@@ -1,0 +1,90 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/viswe/OneDrive/Desktop/feature/Verilog/job/day_18(select_adder)
+vfour_bit_select_adder
+Z1 !s110 1788069476
+!i10b 1
+!s100 HDoG9oQ`0o;h2`Wdam;jn0
+IKBBPX0TTTLGHJ0M7ZeZga0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z3 w1788068791
+Z4 8select.v
+Z5 Fselect.v
+L0 8
+Z6 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z7 !s108 1788069476.000000
+Z8 !s107 select.v|
+Z9 !s90 -reportprogress|300|select.v|
+!i113 1
+Z10 tCvgOpt 0
+vmux
+R1
+!i10b 1
+!s100 e_T<a?0=RSQE;cKK[WUEM2
+I@lk`=_;>ncm3<]gRcH3EK0
+R2
+R0
+R3
+R4
+R5
+L0 1
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vn_bit_ripple_adder
+R1
+!i10b 1
+!s100 M0@8bh5KjQZ98JN`nQ=dA0
+I[8QSn;OoYF1]oYmR>BZNb2
+R2
+R0
+w1787303251
+8n_bit_ripple.v
+Fn_bit_ripple.v
+L0 1
+R6
+r1
+!s85 0
+31
+R7
+!s107 n_bit_ripple.v|
+!s90 -reportprogress|300|n_bit_ripple.v|
+!i113 1
+R10
+vtb
+R1
+!i10b 1
+!s100 lMM]lDo5lToRT8SZ7ZORY1
+IZCz9WdX7JF6h`0J4U0nXz3
+R2
+R0
+w1788069440
+8tb.v
+Ftb.v
+L0 1
+R6
+r1
+!s85 0
+31
+R7
+!s107 tb.v|
+!s90 -reportprogress|300|tb.v|
+!i113 1
+R10
