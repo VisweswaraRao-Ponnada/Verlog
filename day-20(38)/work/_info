@@ -1,0 +1,80 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/viswe/OneDrive/Desktop/feature/Verilog/job/day-20(38)
+T_opt
+!s110 1788368376
+V:De]eXhdP]TVW7[=SIVCR0
+04 2 4 work tb fast 0
+=1-f8fe5e2f7e25-6a9855f7-2ce-4480
+o-quiet -auto_acc_if_foreign -work work
+Z1 tCvgOpt 0
+n@_opt
+OL;O;10.7c;67
+R0
+vone_two_decoder
+Z2 !s110 1788369190
+!i10b 1
+!s100 ]6eSRP[nTkngOPZ9`IF[E3
+IiJ>efi?PM`TIARe[HNFUk3
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1788369183
+Z5 8dut.v
+Z6 Fdut.v
+L0 1
+Z7 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z8 !s108 1788369190.000000
+Z9 !s107 dut.v|
+Z10 !s90 -reportprogress|300|dut.v|
+!i113 1
+R1
+vtb
+!s110 1788369191
+!i10b 1
+!s100 YiVg83aioTB65E2fzbe:S2
+IeS;`lYQoSXnTKzj_FzUm@2
+R3
+R0
+w1788368658
+8tb.v
+Ftb.v
+L0 1
+R7
+r1
+!s85 0
+31
+!s108 1788369191.000000
+!s107 tb.v|
+!s90 -reportprogress|300|tb.v|
+!i113 1
+R1
+vthree_eight_decoder
+R2
+!i10b 1
+!s100 l8oLj^I[7o8XKg?[WLVkQ3
+IoPOj_WVzW<Ti=5CNU`ECf3
+R3
+R0
+R4
+R5
+R6
+L0 26
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R1
