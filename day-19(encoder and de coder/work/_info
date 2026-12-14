@@ -1,0 +1,70 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/viswe/OneDrive/Desktop/feature/Verilog/job/day-19(encoder and de coder
+vdencoder
+Z1 !s110 1788183893
+!i10b 1
+!s100 _ATDN8VF[<UcS2QEK`OA<2
+IAo1>[X8;eBo>Ihg^a<i]?2
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1788183758
+8deco.v
+Fdeco.v
+L0 1
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1788183893.000000
+!s107 deco.v|
+!s90 -reportprogress|300|deco.v|
+!i113 1
+Z5 tCvgOpt 0
+vencoder
+!s110 1788183689
+!i10b 1
+!s100 OQ<dmkO`5V^>4`dAiiQGW0
+I_JHgF<GRg7zzGnQ[aR^C11
+R2
+R0
+w1788182137
+8enco.v
+Fenco.v
+L0 1
+R3
+r1
+!s85 0
+31
+!s108 1788183689.000000
+!s107 enco.v|
+!s90 -reportprogress|300|enco.v|
+!i113 1
+R5
+vtb
+R1
+!i10b 1
+!s100 KNGaKT7knh4AIYI8DNUiA3
+IQd85`e9PU]1UUjHO;iCT[0
+R2
+R0
+w1788183882
+8dec_tb.v
+Fdec_tb.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+!s107 dec_tb.v|
+!s90 -reportprogress|300|dec_tb.v|
+!i113 1
+R5
