@@ -1,0 +1,70 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/viswe/OneDrive/Desktop/feature/Verilog/job/day_22(full_add_use_38_decoder)
+veight_three_encoder
+!s110 1788445407
+!i10b 1
+!s100 [cILUfmnbD7k=TKX@G:Sh3
+I7AjV6Qkg0OdQL1Pna=OfY1
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1788444783
+8encode.v
+Fencode.v
+L0 1
+Z2 OV;L;10.5b;63
+r1
+!s85 0
+31
+!s108 1788445407.000000
+!s107 encode.v|
+!s90 -reportprogress|300|encode.v|
+!i113 1
+Z3 tCvgOpt 0
+vtb
+Z4 !s110 1788446461
+!i10b 1
+!s100 ?c5QzdA3D2c=GgMalPWk82
+Ij>Qd8i>`PWREm?XaBNE6B2
+R1
+R0
+w1788442423
+8tb.v
+Ftb.v
+L0 1
+R2
+r1
+!s85 0
+31
+Z5 !s108 1788446461.000000
+!s107 tb.v|
+!s90 -reportprogress|300|tb.v|
+!i113 1
+R3
+vthree_8_decoder
+R4
+!i10b 1
+!s100 z<cZFPb]?C_OGz?YE;X8J2
+IOoQMGSnmMSN:o8UPg_5V51
+R1
+R0
+w1788442294
+8dut.v
+Fdut.v
+L0 1
+R2
+r1
+!s85 0
+31
+R5
+!s107 dut.v|
+!s90 -reportprogress|300|dut.v|
+!i113 1
+R3
