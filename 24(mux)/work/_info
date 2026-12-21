@@ -1,0 +1,70 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/viswe/OneDrive/Desktop/feature/Verilog/job/24(mux)
+vmux
+Z1 !s110 1789397281
+!i10b 1
+!s100 aYii6?f_8J?[`>1W@BkJ<1
+I27J504J[N76B`XXcMY;dz0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1789397190
+8mux_sixteen.v
+Fmux_sixteen.v
+L0 1
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1789397281.000000
+!s107 mux_sixteen.v|
+!s90 -reportprogress|300|mux_sixteen.v|
+!i113 1
+Z5 tCvgOpt 0
+vmux4_1
+!s110 1789397282
+!i10b 1
+!s100 :Ram5A[R6SRZjNRfz``cK1
+Ifz9aizmjQXJJ7]9AYO27k2
+R2
+R0
+w1789309383
+8mux.v
+Fmux.v
+L0 1
+R3
+r1
+!s85 0
+31
+!s108 1789397282.000000
+!s107 mux.v|
+!s90 -reportprogress|300|mux.v|
+!i113 1
+R5
+vtb
+R1
+!i10b 1
+!s100 D3@4ghd8<BcRFVT@@TmnY2
+I?ZmGL9;=HZ6c@K3[IgCiY1
+R2
+R0
+w1789388473
+8tbsixteen.v
+Ftbsixteen.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+!s107 tbsixteen.v|
+!s90 -reportprogress|300|tbsixteen.v|
+!i113 1
+R5
