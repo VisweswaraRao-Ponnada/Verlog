@@ -1,0 +1,94 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/viswe/OneDrive/Desktop/feature/Verilog/job/28/synchronus_ff
+vd_ff
+!s110 1790313515
+!i10b 1
+!s100 XW;YN_D@2L<e8O_Qf?`Po3
+IzI>bd9Yc?>j`]PoW0:6mK2
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1790262205
+8d_ff.v
+Fd_ff.v
+L0 1
+Z2 OV;L;10.5b;63
+r1
+!s85 0
+31
+!s108 1790313515.000000
+!s107 d_ff.v|
+!s90 -reportprogress|300|d_ff.v|+acc|
+!i113 1
+Z3 o+acc
+Z4 tCvgOpt 0
+vjk_ff
+Z5 !s110 1790317246
+!i10b 1
+!s100 4f]<dSm2]2bibjK:HYOim0
+I82TR?T1PGlXA_T?fN6L`>3
+R1
+R0
+w1790258665
+8jk_ff.v
+Fjk_ff.v
+L0 1
+R2
+r1
+!s85 0
+31
+Z6 !s108 1790317246.000000
+!s107 jk_ff.v|
+!s90 -reportprogress|300|jk_ff.v|+acc|
+!i113 1
+R3
+R4
+vsr
+!s110 1790184834
+!i10b 1
+!s100 FBA5Q;ZOfUDP[oWEdQLVT3
+I;>X6LZXzOkh>M[2HAUmlG1
+R1
+R0
+w1790183908
+8sr_ff.v
+Fsr_ff.v
+L0 1
+R2
+r1
+!s85 0
+31
+!s108 1790184834.000000
+!s107 sr_ff.v|
+!s90 -reportprogress|300|sr_ff.v|+acc|
+!i113 1
+R3
+R4
+vtb
+R5
+!i10b 1
+!s100 R>deM:S7Tg]Gzn_SRaklY1
+ICTTbcAJQ4Zi?o`=Y5R5zD3
+R1
+R0
+w1790262287
+8jk_tb.v
+Fjk_tb.v
+L0 1
+R2
+r1
+!s85 0
+31
+R6
+!s107 jk_tb.v|
+!s90 -reportprogress|300|jk_tb.v|+acc|
+!i113 1
+R3
+R4

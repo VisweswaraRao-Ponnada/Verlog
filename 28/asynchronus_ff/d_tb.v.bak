@@ -1,0 +1,18 @@
+module tb();
+reg d,clk,reset;
+wire q;
+wire qbar;
+
+d_ff dut(q,qbar,d,clk,reset);
+always #5 clk =~clk;
+initial begin
+$monitor("reset=%b,d=%b,q=%b,qbar=%b",reset,d,q,qbar);
+clk=0;
+d=0; reset=0; #5;
+d=0; reset=1; #10;
+d=1; reset=1; #10;
+reset=0; #5;
+
+$finish;
+end
+endmodule

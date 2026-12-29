@@ -1,0 +1,10 @@
+module tb();
+
+reg d,clk,reset;
+wire q;
+wire qbar;
+
+d_ff dut(q,qbar,d,clk,reset);
+ 
+always #5 clk = ~clk;
+initial
