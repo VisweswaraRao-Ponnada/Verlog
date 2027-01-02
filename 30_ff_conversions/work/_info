@@ -1,0 +1,113 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/viswe/OneDrive/Desktop/feature/Verilog/job/30_ff_conversions
+vd_ff
+!s110 1790443040
+!i10b 1
+!s100 XW;YN_D@2L<e8O_Qf?`Po3
+IzI>bd9Yc?>j`]PoW0:6mK2
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1790262205
+8d_ff.v
+Fd_ff.v
+L0 1
+Z2 OV;L;10.5b;63
+r1
+!s85 0
+31
+!s108 1790443040.000000
+!s107 d_ff.v|
+!s90 -reportprogress|300|d_ff.v|+acc|
+!i113 1
+Z3 o+acc
+Z4 tCvgOpt 0
+vd_to_jk
+Z5 !s110 1790443039
+!i10b 1
+!s100 6[16>^I6M2f:<0_TYFR_@3
+I^A29:oBg?cF70L;553hhO1
+R1
+R0
+w1790267401
+8d_to_jk.v
+Fd_to_jk.v
+L0 1
+R2
+r1
+!s85 0
+31
+Z6 !s108 1790443039.000000
+!s107 d_to_jk.v|
+!s90 -reportprogress|300|d_to_jk.v|+acc|
+!i113 1
+R3
+R4
+vsr
+Z7 !s110 1790347212
+!i10b 1
+!s100 FBA5Q;ZOfUDP[oWEdQLVT3
+IYG[heOSm]0jh4Q?V?;E=?2
+R1
+R0
+w1790183908
+8sr_ff.v
+Fsr_ff.v
+L0 1
+R2
+r1
+!s85 0
+31
+Z8 !s108 1790347212.000000
+!s107 sr_ff.v|
+!s90 -reportprogress|300|sr_ff.v|
+!i113 1
+R4
+vsr_to_d
+R7
+!i10b 1
+!s100 8PYNm^n;lQWG<J0]J<Y8:1
+IL@4Oo[UnNe>2HC1GZPA>_1
+R1
+R0
+w1790347046
+8sr_to_dff.v
+Fsr_to_dff.v
+L0 1
+R2
+r1
+!s85 0
+31
+R8
+!s107 sr_to_dff.v|
+!s90 -reportprogress|300|sr_to_dff.v|
+!i113 1
+R4
+vtb
+R5
+!i10b 1
+!s100 JM;bd>miXfRVz6Y:Rf3Rg3
+IWz5>HbDg]o>6[I5VEH>UL3
+R1
+R0
+w1790442961
+8do_to_jk_tb.v
+Fdo_to_jk_tb.v
+L0 1
+R2
+r1
+!s85 0
+31
+R6
+!s107 do_to_jk_tb.v|
+!s90 -reportprogress|300|do_to_jk_tb.v|+acc|
+!i113 1
+R3
+R4
